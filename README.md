@@ -2,7 +2,7 @@
 Simple IoT temperature and humidity monitor using ESP32 and MQTT.
 This project demonstrates a simple Internet of Things (IoT) setup that measures temperature and humidity using a DHT11 sensor connected to an ESP32 microcontroller. The sensor data is transmitted via Wi-Fi and published to a local Mosquitto MQTT broker. The data can be viewed in MQTT Explorer, analyzed using Wireshark, or displayed through a basic ESP32 web page.
 
-🧩 Features
+# Features
 
 Reads temperature and humidity from DHT11 (or DHT22)
 
@@ -16,7 +16,7 @@ Supports non-blocking MQTT reconnection
 
 Compatible with MQTT Explorer and Wireshark for verification
 
-⚙️ Hardware Requirements
+# Hardware Requirements
 
 ESP32 Development Board
 
@@ -28,7 +28,7 @@ Wi-Fi router (local network)
 
 Desktop computer running Mosquitto MQTT Broker
 
-🔧 Software Requirements
+# Software Requirements
 
 Arduino IDE
 
@@ -48,7 +48,7 @@ MQTT Broker: Mosquitto (local host)
 
 MQTT Client Tools: MQTT Explorer, Wireshark
 
-🧠 How It Works
+# How It Works
 
 The ESP32 reads temperature and humidity data from the DHT sensor.
 
